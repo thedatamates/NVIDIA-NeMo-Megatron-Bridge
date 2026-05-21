@@ -29,7 +29,7 @@ description = "Megatron Bridge: Training Recipes for Megatron-based LLM and VLM 
 readme = "README.md"
 dynamic = ["version"]
 license = {file = "LICENSE"}
-requires-python = ">=3.12,<3.13"
+requires-python = ">=3.12,<3.14"
 authors = [{ name = "NVIDIA", email = "nemo-toolkit@nvidia.com" }]
 maintainers = [
     { name = "Ananth Subramaniam", email = "ansubramania@nvidia.com" },
@@ -143,7 +143,7 @@ name = "nvidia"
 url = "https://pypi.nvidia.com"
 
 [tool.uv.sources]
-megatron-core = { path = "3rdparty/Megatron-LM/", editable = true }
+megatron-core = { path = "../megatron-lm", editable = true }
 nvidia-modelopt = { index = "nvidia" }
 
 [project.optional-dependencies]
